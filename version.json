@@ -1,11 +1,18 @@
 {
-    "code": "1.6.6",
+    "code": "1.6.8",
     "update": [
-        "一站式登录时支持接收微信二步认证码 @BenderBlog",
-        "借书页面重写 @A1nair @BenderBlog",
-        "程序内字体大小粗细调整 @clever-max"
+        "课程表界面和架构修改 @Lagrange-X @L1angYun @ChiiAya @BenderBlog @imaginary_17",
+        "空调遥控器 @aqqkad @L1angYun @lhx-666-cool",
+        "重构设置页面 @imoscarz @BenderBlog @Dami-wq-k03",
+        "猜书名游戏 @BenderBlog",
+        "校园通知查询 @LumDust",
+        "空闲教室优化 @L1angYun",
+        "电费页面支持多个电表 @BenderBlog",
+        "课表显示体育课地点 @clever-max",
+        "修复问题 @aqqkad @BenderBlog @L1angYun @A1nair",
+        "迁移国际化框架 @hazuki-keatsu"
     ],
     "ioslink": "https://apps.apple.com/cn/app/xdyou/id6461723688",
-    "fdroid": "https://ustc-nju.mirrors.cernet.edu.cn/fdroid/repo/io.github.benderblog.traintime_pda_503.apk",
-    "github": "https://github.com/BenderBlog/traintime_pda/releases/tag/v1.6.6"
+    "fdroid": "https://ustc-nju.mirrors.cernet.edu.cn/fdroid/repo/io.github.benderblog.traintime_pda_523.apk",
+    "github": "https://github.com/BenderBlog/traintime_pda/releases/tag/v1.6.8"
 }
